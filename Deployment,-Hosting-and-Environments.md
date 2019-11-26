@@ -172,6 +172,8 @@ This Docker image must load all environment dependencies, compile the project an
       terraform plan
       terraform apply
 
+* Reference terraform [CircleCI config](https://github.com/Teknikio/pxt-teknikio/blob/master/terraforms/terraform.tf)
+
 # Troubleshooting
 * ECS updates and terraform execution
 
