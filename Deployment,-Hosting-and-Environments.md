@@ -51,8 +51,7 @@ This Docker image must load all environment dependencies, compile the project an
         && rm -rf /usr/src/app/tmp
       # ~~~
 
-- Most critical part is specifying the proper entrympoint to run the application.
-- We do not want to use `pxt serve` for remote environments, and simple want to host static output
+- Most critical part is specifying the proper entry point to run the application. We do not want to use `pxt serve` for remote environments, and simple want to host static output
 
       # ~~~ Expose the port from this container
       EXPOSE ${PORT}
