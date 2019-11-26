@@ -179,10 +179,6 @@ This Docker image must load all environment dependencies, compile the project an
 
     https://aws.amazon.com/premiumsupport/knowledge-center/cloudformation-custom-name/
 
-# Open Questions
-* Local docker environments and development, what is standard practice?
-* Image tagging practices - should we tag $CIRCLESHA1 & :latest?
-
 # Further Reading
 * [CircleCI - ECS Orb](https://circleci.com/orbs/registry/orb/circleci/aws-ecs)
 * [CircleCI - Workspaces and Sharing Data](https://circleci.com/docs/2.0/workflows/#using-workspaces-to-share-data-among-jobs)
