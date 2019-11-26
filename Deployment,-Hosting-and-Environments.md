@@ -149,7 +149,7 @@ This Docker image must load all environment dependencies, compile the project an
 
 * FARGATE clusters are reserved for Production and Staging environments whereas EC2 clusters are used for integration and sandbox environments where instance access can serve useful.
 
-* [Templates](https://github.com/cxnfashion/catalog-svc/tree/master/terraform_deploy/cloudformation-templates)
+* [Templates](https://github.com/Teknikio/pxt-teknikio/tree/master/terraforms/cloudformations)
 
 ## Terraform
 
