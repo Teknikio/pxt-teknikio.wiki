@@ -76,7 +76,7 @@ This Docker image must load all environment dependencies, compile the project an
 
 * **Run** the docker file
 
-      docker run -p 3232:3232 ${REPOSITORY_URL}/test-service-scala:latest
+      docker run -p 3232:3232 pxt-teknikio:latest
 
 * **Tag** the local Docker image 
 
